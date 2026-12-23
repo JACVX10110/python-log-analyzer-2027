@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated reports
+reports/*.csv
+reports/*.txt
+
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
